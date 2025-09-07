@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/barbearia.css' %}">
+</head>
+</head>
+<body>
+
+    <h1>Barbearia</h1><br>
+    <img src="{% static 'img/barbearia.png' %}" alt="Imagem da Barbearia"><br>
+    <h2>Sobre a Barbearia</h2><br>
+    <p>Localizada no coração da cidade a Barbearia traz para o mercado inovação em cortes de cabelos.</p>
+    <p><i>Nossa missão é:</i> <i class="cor">"proporcionar auto-estima e qualidade de vida aos clientes".</i></p><br>
+    <p>Oferecemos profissionais experientes e antenados às mudanças no mundo da moda. 
+    O atendimento possui padrão de excelência e agilidade, garantindo qualidade e satisfação dos nossos clientes.</p><br>
+
+    <a href="{% url 'externa' %}">
+        <button id="login-button" type="submit">Ir para login</button>
+    </a>
+
+</body>
+</html>
